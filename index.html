@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>Clock</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div id="app">
+      <div class="clock">
+        
+        <!-- Analog -->
+        <div class="analog-clock">
+          <!-- Numbers around clock -->
+          <div class="numbers">
+            <span style="--i:1">1</span>
+            <span style="--i:2">2</span>
+            <span style="--i:3">3</span>
+            <span style="--i:4">4</span>
+            <span style="--i:5">5</span>
+            <span style="--i:6">6</span>
+            <span style="--i:7">7</span>
+            <span style="--i:8">8</span>
+            <span style="--i:9">9</span>
+            <span style="--i:10">10</span>
+            <span style="--i:11">11</span>
+            <span style="--i:12">12</span>
+          </div>
+
+          <!-- tick marks -->
+          <div class="ticks">
+            <!-- 60 ticks -->
+            <div></div><div></div><div></div><div></div><div></div>
+            <div></div><div></div><div></div><div></div><div></div>
+            <div></div><div></div><div></div><div></div><div></div>
+            <div></div><div></div><div></div><div></div><div></div>
+            <div></div><div></div><div></div><div></div><div></div>
+            <div></div><div></div><div></div><div></div><div></div>
+            <div></div><div></div><div></div><div></div><div></div>
+            <div></div><div></div><div></div><div></div><div></div>
+            <div></div><div></div><div></div><div></div><div></div>
+            <div></div><div></div><div></div><div></div><div></div>
+            <div></div><div></div><div></div><div></div><div></div>
+            <div></div><div></div><div></div><div></div><div></div>
+          </div>
+
+          <!-- hands -->
+          <div class="hand hour" id="hourHand"></div>
+          <div class="hand minute" id="minuteHand"></div>
+          <div class="hand second" id="secondHand"></div>
+          <div class="pin"></div>
+        </div>
+
+        <!-- Digital + world clocks -->
+        <div class="digital">
+          <div class="time" id="digitalTime">--:--:--</div>
+          <div class="date" id="digitalDate">--</div>
+
+          <!-- World clocks -->
+          <div class="world-times" id="worldTimes"></div>
+        </div>
+
+        <!-- Controls -->
+        <div class="controls">
+          <label class="switch">
+            <input type="checkbox" id="smoothToggle" checked />
+            <span> Smooth second hand</span>
+          </label>
+          <label class="switch">
+            <input type="checkbox" id="twentyFourToggle" checked />
+            <span> 24-hour format</span>
+          </label>
+          <button id="themeToggle" aria-label="Toggle theme">🌓 Theme</button>
+        </div>
+
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
